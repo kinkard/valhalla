@@ -15,7 +15,7 @@
 namespace valhalla {
 namespace skadi {
 
-enum class format_t { RAW, GZIP, LZ4 };
+enum class format_t : uint8_t { RAW, GZIP, LZ4 };
 
 // the source file of one 1x1 degree cell
 struct hgt_file {
